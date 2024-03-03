@@ -39,7 +39,7 @@ what each of them should do.
 3. This pipeline requires [jenkins shared library](https://github.com/alexanderbazhenoff/jenkins-shared-library)
    connection.
 4. [AnsiColor Jenkins plugin](https://plugins.jenkins.io/ansicolor/) for colour console output.
-5. To run ansible inside a wrapper plugin you may need to install
+5. To run ansible inside a wrapper plugin, you may need to install
    [Ansible Jenkins plugin](https://plugins.jenkins.io/ansible/) (optional, not required by default).
 
 ## Setting up
@@ -50,10 +50,11 @@ what each of them should do.
 2. Install all required [Jenkins plugins](https://www.jenkins.io/doc/book/managing/plugins/) on Jenkins server (see
    ['Requirements'](#requirements)).
 3. Set up pipeline constants (especially repositories) (see. ['Pipeline constants'](#pipeline-constants).
-4. Read [detailed manual](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/wiki) with pipeline
-   config format description to create your own, or use example configs (e.g.
-   ['example-pipeline'](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/example-pipeline.yaml).
-   You should create pipeline from SCM with the same name as your config file (except name prefix and extension - see
+4. Read 
+   [detailed manual](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/wiki/Settings-file-format)
+   with pipeline config format description to create your own, or use example configs (e.g.
+   ['example-pipeline'](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/example-pipeline.yaml)).
+   You should create a pipeline from SCM with the same name as your config file (except name prefix and extension - see
    'PipelineNameRegexReplace' in ['Pipeline constants'](#pipeline-constants)) configured to fetch this repository and
    code in
    [jenkins-universal-wrapper-pipeline.groovy](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/blob/main/jenkins-universal-wrapper-pipeline.groovy)
