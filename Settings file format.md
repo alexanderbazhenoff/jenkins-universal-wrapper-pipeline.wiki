@@ -1,10 +1,11 @@
+<!-- markdownlint-disable MD001 MD007 MD025 MD033 MD041 -->
 The Universal Wrapper Pipeline configuration file should be corresponded to all
 [yaml syntax standards](https://yaml.org/). One single settings file for one single wrapper pipeline. But exceptions
 using [regular expressions](#example-1) in pipeline names are also possible: one configuration file can be used in
 several copies of pipeline with different names. The general structure of configuration files is described in section
 ['Configuration files main keys'](#configuration-files-main-keys).
 
-## Configuration files names
+# Configuration files names
 
 Configuration files should be named as `pipeline-name.yaml` and placed in `settings/` folder of repository (can be
 changed by `SettingsRelativePathPrefix` pipeline constant or `JUWP_RELATIVE_PATH_PREFIX` environment variable).
@@ -1277,11 +1278,11 @@ playbooks:
 
 # Configuration file examples
 
-- [`example-pipeline.yaml`](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/example-pipeline.yaml):
-  an abstract but working example with the maximum set of supported options and usage comments. Some actions end with an
-  error, but this is normal for demonstrating their handling and console logging.
-- [`downstream-example-pipeline.yaml`](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/downstream-example-pipeline.yaml):
-  an abstract but working example of how to configure the launch of downstream pipelines and work with artifact files.
-- [`install-postgresql.yaml`](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/install-postgresql.yaml) -
-  example wrapper for installing PostgreSQL for Linux using the ansible role
+- [`example-pipeline.yaml`](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/example-pipeline.yaml): an abstract but working example with the maximum set of
+  supported options and usage comments. Some actions end with an error, but this is normal for demonstrating their
+  handling and console logging.
+- [`downstream-example-pipeline.yaml`](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/downstream-example-pipeline.yaml): an abstract but working example of
+  how to configure the launch of downstream pipelines and work with artifact files.
+- [`install-postgresql.yaml`](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/install-postgresql.yaml) - example wrapper for installing PostgreSQL for Linux
+  using the ansible role
   [postgresql](https://github.com/alexanderbazhenoff/ansible-collection-linux/tree/main/roles/postgresql).

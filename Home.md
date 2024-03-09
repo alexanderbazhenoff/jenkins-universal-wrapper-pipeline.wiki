@@ -1,17 +1,20 @@
+<!-- markdownlint-disable MD033 MD041 -->
 <div align='center'>
 Fast and easy way to create Jenkins pipelines through yaml configuration files.
 
-[**English**](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/wiki) • 
-[Russian](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/wiki)
+[**English**](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/wiki) •
+ [Russian](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/wiki)
 </div>
 
+# Universal Wrapper Pipeline for Jenkins
+<!-- markdownlint-disable MD033 MD041 -->
 ## About
 
-Jenkins Universal Wrapper Pipeline allows you to create multistage pipelines by describing actions in a stages in yaml
-files. You don't need Groovy programming language knowledge, even declarative Jenkins pipeline style. Just create
-a configuration file and describe all stages and actions should be done.The syntax and structure of the configs is in
-many ways reminds of the GitLab, GitHub or Travis CI. It's very similar writing stages, actions then action description
-what each of them should do.
+Jenkins Universal Wrapper Pipeline allows you to create multistage pipelines by describing actions in a stages,
+specifying them inside yaml file. You don't need Groovy programming language knowledge, even declarative Jenkins
+pipeline style. Just create a configuration file and describe all stages and actions should be done. The syntax and
+structure of the configs is in many ways reminds of the GitLab, GitHub or Travis CI. It's very similar writing stages,
+actions then action description what each of them should do.
 
 ## Main features
 
@@ -39,7 +42,7 @@ what each of them should do.
 3. This pipeline requires [jenkins shared library](https://github.com/alexanderbazhenoff/jenkins-shared-library)
    connection.
 4. [AnsiColor Jenkins plugin](https://plugins.jenkins.io/ansicolor/) for colour console output.
-5. To run ansible inside a wrapper plugin, you may need to install
+5. To run ansible inside a wrapper plugin you may need to install
    [Ansible Jenkins plugin](https://plugins.jenkins.io/ansible/) (optional, not required by default).
 
 ## Setting up
@@ -50,15 +53,12 @@ what each of them should do.
 2. Install all required [Jenkins plugins](https://www.jenkins.io/doc/book/managing/plugins/) on Jenkins server (see
    ['Requirements'](#requirements)).
 3. Set up pipeline constants (especially repositories) (see. ['Pipeline constants'](#pipeline-constants).
-4. Read 
-   [detailed manual](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/wiki/Settings-file-format)
-   with pipeline config format description to create your own, or use example configs (e.g.
-   ['example-pipeline'](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/example-pipeline.yaml)).
-   You should create a pipeline from SCM with the same name as your config file (except name prefix and extension - see
+4. Read [detailed manual](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings) with pipeline
+   config format description to create your own, or use example configs (e.g.
+   ['example-pipeline'](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/blob/main/settings/example-pipeline.yaml).
+   You should create pipeline from SCM with the same name as your config file (except name prefix and extension - see
    'PipelineNameRegexReplace' in ['Pipeline constants'](#pipeline-constants)) configured to fetch this repository and
-   code in
-   [jenkins-universal-wrapper-pipeline.groovy](https://github.com/alexanderbazhenoff/jenkins-universal-wrapper-pipeline/blob/main/jenkins-universal-wrapper-pipeline.groovy)
-   file.
+   code in [jenkins-universal-wrapper-pipeline.groovy](jenkins-universal-wrapper-pipeline.groovy) file.
 5. Some used methods in pipeline code may require administrators to approve a usage of them (see
    ["In-process Script Approval"](https://www.jenkins.io/doc/book/managing/script-approval/) in official documentation).
 
@@ -82,7 +82,7 @@ constant values.
 - `PipelineNameRegexReplace` list constant or `JUWP_PIPELINE_NAME_REGEX_REPLACE` environment variable (comma separated
   list of regular expressions, e.g: `'value1, value2, value3'`): regular expression for jenkins pipeline name, a
   string that will be cut from pipeline name to become a filename of yaml pipeline settings to be loaded.
-- `AnsibleInstallationName` constant: ansible installation name from jenkins Global Configuration Tool or empty for
+- `AnsibleInstallationName` constant: ansible installation name from Jenkins Global Configuration Tool or empty for
   defaults from [jenkins shared library](https://github.com/alexanderbazhenoff/jenkins-shared-library) (see
   ['Ansible Jenkins plugin'](https://plugins.jenkins.io/ansible/) documentation). *Not used and will probably be removed
   soon as recent changes in [jenkins shared library](https://github.com/alexanderbazhenoff/jenkins-shared-library) runs
