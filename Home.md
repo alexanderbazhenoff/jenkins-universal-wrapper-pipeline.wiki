@@ -9,6 +9,7 @@ Fast and easy way to create Jenkins pipelines through yaml configuration files.
  [Russian](https://github.com/alexanderbazhenoff/universal-wrapper-pipeline-settings/wiki)
 </div>
 <!-- markdownlint-disable MD033 MD041 -->
+
 ## About
 
 Jenkins Universal Wrapper Pipeline allows you to create multistage pipelines by describing actions in a stages,
